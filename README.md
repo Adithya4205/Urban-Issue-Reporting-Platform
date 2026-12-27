@@ -4,6 +4,8 @@ Residents can pin a street problem to a map, attach a photo and describe what ne
 
 ![Administrator summary rendered with four sample reports](docs/demo.svg)
 
+![Administrator review of four fictional issues after two status updates](docs/urban.png)
+
 ## Run locally
 
 Use Node.js 22.12 or later in the 22 series, npm and a running MongoDB 7 server. Internet access is needed for map tiles.
